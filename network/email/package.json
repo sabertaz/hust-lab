@@ -29,7 +29,7 @@
     "should": "^13.2.3"
   },
   "dependencies": {
-    "mdui": "^0.4.3",
+    "mdui": "^2.1.5",
     "socket.io": "^1.7.4"
   }
 }

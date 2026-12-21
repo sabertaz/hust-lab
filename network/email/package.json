@@ -26,7 +26,7 @@
   "devDependencies": {
     "electron": "^1.8.8",
     "mocha": "^3.5.3",
-    "should": "^11.2.1"
+    "should": "^13.2.3"
   },
   "dependencies": {
     "mdui": "^0.4.3",

@@ -24,12 +24,12 @@
   },
   "homepage": "https://github.com/sabertaz/hust-network-lab#readme",
   "devDependencies": {
-    "electron": "^1.6.2",
-    "mocha": "^3.2.0",
+    "electron": "^1.8.8",
+    "mocha": "^3.5.3",
     "should": "^11.2.1"
   },
   "dependencies": {
-    "mdui": "^0.1.2",
-    "socket.io": "^1.7.3"
+    "mdui": "^0.4.3",
+    "socket.io": "^1.7.4"
   }
 }

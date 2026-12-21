@@ -21,10 +21,10 @@
   },
   "homepage": "https://github.com/sabertaz/hust-os-2017#readme",
   "dependencies": {
-    "readline-sync": "^1.4.6"
+    "readline-sync": "^1.4.10"
   },
   "devDependencies": {
-    "mocha": "^3.2.0",
-    "should": "^11.2.0"
+    "mocha": "^3.5.3",
+    "should": "^11.2.1"
   }
 }

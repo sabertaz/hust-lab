@@ -1,12 +1,12 @@
 # HUST Lab
 
 [![Author](https://img.shields.io/badge/author-sabertaz-lightgrey?style=for-the-badge)](https://github.com/sabertaz)
-[![LICENSE](https://img.shields.io/github/license/sabertazimi/hust-lab?style=for-the-badge)](https://raw.githubusercontent.com/sabertazimi/hust-lab/main/LICENSE)
-[![Code Size](https://img.shields.io/github/languages/code-size/sabertazimi/hust-lab?logo=visualstudiocode&style=for-the-badge)](https://github.com/sabertaz/hust-lab)
+[![LICENSE](https://img.shields.io/github/license/sabertaz/hust-lab?style=for-the-badge)](https://raw.githubusercontent.com/sabertaz/hust-lab/main/LICENSE)
+[![Code Size](https://img.shields.io/github/languages/code-size/sabertaz/hust-lab?logo=visualstudiocode&style=for-the-badge)](https://github.com/sabertaz/hust-lab)
 
 ## LICENSE
 
-MIT License Copyright (c) 2017 [@sabertazimi](https://github.com/sabertaz)
+MIT License Copyright (c) 2017 [@sabertaz](https://github.com/sabertaz)
 
 ## Contact
 

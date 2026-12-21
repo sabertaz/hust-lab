@@ -30,6 +30,6 @@
   },
   "dependencies": {
     "mdui": "^2.1.5",
-    "socket.io": "^1.7.4"
+    "socket.io": "^4.8.4"
   }
 }

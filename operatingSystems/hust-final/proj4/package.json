@@ -14,7 +14,7 @@
   "author": "sabertazimi",
   "license": "MIT",
   "devDependencies": {
-    "electron": "^1.8.8"
+    "electron": "^45.8.2"
   },
   "dependencies": {}
 }
